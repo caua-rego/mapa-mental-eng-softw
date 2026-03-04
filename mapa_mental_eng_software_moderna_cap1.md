@@ -3,7 +3,7 @@
 Versão simplificada e direta dos conceitos do Capítulo 1 para leitura rápida.
 
 ```mermaid
-%%{init: {'theme': 'dark', 'themeVariables': { 'darkMode': true, 'fontFamily': 'Inter, sans-serif' }}}%%
+%%{init: {'theme': 'default', 'themeVariables': { 'fontFamily': 'Inter, sans-serif' }}}%%
 mindmap
   root((Eng. de Software<br/>Moderna))
     História e Conceitos
